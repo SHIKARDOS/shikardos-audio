@@ -14,6 +14,8 @@
 No ads. No accounts. No subscriptions. No tracking — your music and your habits stay on your phone.
 Android 8.0 and newer · 18 interface languages, English included.
 
+<p align="center">🔐 <b>Bi KON</b> — an end-to-end encrypted messenger inside the player: no phone number, no e-mail, <a href="https://github.com/SHIKARDOS/kon">open protocol and source</a>.</p>
+
 ---
 
 ## Why people install it
