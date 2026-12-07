@@ -11,10 +11,17 @@
   <a href="https://shikardos.net">shikardos.net</a>
 </p>
 
+**Current release: SHIKARDOS AUDIO 1.2.9+27 (7 December 2026).**
+
+| Build | APK | Size | SHA-256 |
+|---|---|---|---|
+| ARM64 (Android 8.0+) | [`SHIKARDOS-AUDIO-1.2.9+27-arm64.apk`](https://shikardos.net/downloads/SHIKARDOS-AUDIO-1.2.9+27-arm64.apk) | 82 751 602 bytes | `BC25FC72B79A15A310E673D9A718DE58A47E58BA2D6D3FA270137C6E34B36366` |
+| ARMv7 (32‑bit) | [`SHIKARDOS-AUDIO-1.2.9+27-arm.apk`](https://shikardos.net/downloads/SHIKARDOS-AUDIO-1.2.9+27-arm.apk) | 73 003 644 bytes | `991809B493B20A5C865B4F0E9099E2A07272906125259EF55534483D8021AEDA` |
+
 No ads. No accounts. No subscriptions. No tracking — your music and your habits stay on your phone.
 Android 8.0 and newer · 18 interface languages, English included.
 
-<p align="center">🔐 <b>Bi KON</b> — an end-to-end encrypted messenger inside the player: no phone number, no e-mail, <a href="https://github.com/SHIKARDOS/kon">open protocol and source</a>.</p>
+<p align="center">🔐 <b>SHALASH</b> — an end-to-end encrypted messenger inside the player, built on the open <b>KOVCHEG</b> protection technology: no phone number, no e-mail, <a href="https://github.com/SHIKARDOS/kon">open protocol and source</a>.</p>
 
 ---
 
@@ -23,27 +30,51 @@ Android 8.0 and newer · 18 interface languages, English included.
 ### 🎧 Bit‑perfect output to a USB DAC — without root
 Android normally resamples everything on its way to a DAC. SHIKARDOS AUDIO ships its own USB audio driver (**VULAN**): the music goes straight into your DAC, bit for bit, at the file's own sample rate — 16/24/32‑bit PCM and native DSD / DoP. Volume is turned inside the DAC itself, so the music is never recalculated. The screen shows the whole **Signal path** — tap the format line under the song title to see exactly what happens to the sound from file to headphones.
 
+In release 1.2.9+27 the VULAN pipeline received targeted fixes: control-pipeline clicks, the DoP→PCM transition artefact and a crossfade wheeze are gone. WavPack (`.wv`) with an **embedded CUE sheet** is now supported.
+
 ### 📻 Lossless radio you didn't know existed
-Most internet radio is compressed MP3. A small number of stations around the world broadcast in **FLAC** — CD quality, some even higher. They are hard to find, and almost no player collects them. We did: **164 FLAC stations**, each one listened to and checked by hand that it really is lossless inside. Plus hundreds of regular stations and 500+ "single‑artist" stations that play one musician around the clock.
+Most internet radio is compressed MP3. A small number of stations around the world broadcast in **FLAC** — CD quality, some even higher. They are hard to find, and almost no player collects them. We did: a hand‑verified catalogue of FLAC stations, each one listened to and checked by ear that it really is lossless inside. Plus 1300+ more verified stations and 550 "single‑artist" stations that play one musician around the clock.
 
 ### 📡 Radar: stations ranked by *your* network
 The same station plays differently for different people — it depends on your carrier, Wi‑Fi and where the server stands. **RADAR** turns your phone into a measuring instrument: it knocks on every station from your own network, times the first sound, and (with **Deep check**) listens for dropouts. The list then re‑orders itself so the stations that start fastest and play steadiest *for you* are on top.
 
 ### 🎚️ Sound tools
-- Parametric equalizer (a curve you drag with your finger) and a graphic one with 10 / 15 / 31 bands, ready‑made presets and your own
+- Three equalizers: parametric **PEq** (a curve you drag with your finger), graphic **GEq** with 10 / 15 / 31 bands, and the spatial **ORBITAL** equalizer
+- **21 300 headphone presets** — ready‑made curves for specific headphone models, plus your own
 - **CRYSTAL** (clarity and air) and **GRAVITY** (deep bass without masking vocals)
 - **AudioDNA** — a short hearing test; the player gently adapts the sound to your ears
 - Loudness alignment across your whole library, a look‑ahead limiter against clipping, reverb spaces
 - All of it works through the USB DAC too — and when every effect is off, the player says plainly that the sound is untouched
 
+### 📱 One player, five Editions
+Choose the layout that fits the device: **Phone**, **Tablet**, **Car head‑unit**, **TV** and **Remote**. The same engine, the same features.
+
 ### 🎵 Your music, in any format
-FLAC, WAV, AIFF, ALAC, APE, WavPack, TAK, DSD (DSF/DFF) and hi‑res PCM, CUE sheets that split one‑file albums into tracks, lyrics from tags and .lrc files. Browse by albums, artists, tracks or **folders**.
+FLAC, WAV, AIFF, ALAC, APE, WavPack (`.wv`, including embedded CUE), TAK, DSD (DSF/DFF) and hi‑res PCM, CUE sheets that split one‑file albums into tracks, lyrics from tags and .lrc files. Browse by albums, artists, tracks or **folders**.
 
 ### ☁️ Play straight from a cloud link
 Paste a public share link to a folder on Google Drive, Yandex Disk or Cloud Mail.ru — the folder opens as an album and plays without downloading anything. Hi‑res and DSD included.
 
 ### ✨ Small things that make it home
 Swipe on the cover to change songs or volume · sleep timer · alarm that wakes you with your favourite radio station · volume schedule for morning and night · record a radio stream to a file · backup and transfer of settings · in‑app updates only with your consent · several looks to choose from.
+
+---
+
+## SHALASH — the messenger inside the player (KOVCHEG)
+
+SHALASH is a private messenger that lives inside SHIKARDOS AUDIO. It is not a separate app and has **no phone number, no SIM card, no server-side account**: your identity is a cryptographic key on your own device.
+
+**What is actually implemented in 1.2.9+27:**
+
+- **End-to-end encryption** — `X25519` key agreement → `HKDF-SHA256` key derivation → `AES-256-GCM` authenticated encryption.
+- **Forward secrecy** — a symmetric ratchet (a new key for every message) plus a one-time ephemeral key per session. This is *not* the full Double Ratchet (the per-reply DH step is still a roadmap item).
+- **Opt-in post-quantum exchange** — a hybrid `X25519 + ML-KEM-768` session, enabled only when both peers agree.
+- **Streaming file container KF2** — native, 512 KB chunks, per-chunk nonce and SHA-256 integrity (no whole-file buffering in memory).
+- **Hybrid file delivery** — direct P2P over WebRTC DataChannel for files from **5 MB**, with a seamless fallback to a blind relay **`/blob`** channel that resumes after an interruption, up to **2 GB**.
+- **Hardware key vault** — the root and encryption keys live in **Android Keystore / StrongBox**, outside ordinary app preferences.
+- **Hide-my-IP mode** for calls, **voice calls**, and a **Panic PIN** that wipes keys and turns the vault into noise.
+
+The protocol, the relay and the client-side crypto are open: **https://github.com/SHIKARDOS/kon** — 61 in-app autotests plus 20 checks in the open package. The closed part is only the **VULAN** audio engine, which is not in any public repository.
 
 ---
 
@@ -61,7 +92,7 @@ Swipe on the cover to change songs or volume · sleep timer · alarm that wakes 
 
 ## Install
 
-1. Open **[Releases](https://github.com/SHIKARDOS/shikardos-audio/releases/latest)** and download the `.apk` file.
+1. Open **[Releases](https://github.com/SHIKARDOS/shikardos-audio/releases/latest)** and download the `.apk` file, or use the direct links at the top of this page.
 2. Open it on your phone. Android will ask whether apps may be installed from this source — allow it (this is the normal question for any app not from a store).
 3. On first launch, grant access to music so the player can find your library.
 
