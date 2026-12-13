@@ -112,7 +112,7 @@ Open an [issue](https://github.com/SHIKARDOS/shikardos-audio/issues) — English
 
 ## About
 
-Made in Arkhipo‑Osipovka, a small village on the Black Sea coast. Every station in the lossless catalogue was checked by ear, and half of the features came from listeners' requests.
+Made in Arkhipo‑Osipovka, a small village on the Black Sea coast. Many of the player’s features came from listeners’ requests.
 
 This repository hosts releases and documentation; the source code is not published.
 
