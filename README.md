@@ -34,8 +34,8 @@ Android normally resamples everything on its way to a DAC. SHIKARDOS AUDIO ships
 
 In release 1.2.9+27 the VULAN pipeline received targeted fixes: control-pipeline clicks, the DoP→PCM transition artefact and a crossfade wheeze are gone. WavPack (`.wv`) with an **embedded CUE sheet** is now supported.
 
-### 📻 Lossless radio you didn't know existed
-Most internet radio is compressed MP3. A small number of stations around the world broadcast in **FLAC** — CD quality, some even higher. They are hard to find, and almost no player collects them. We did: a hand‑verified catalogue of FLAC stations, each one listened to and checked by ear that it really is lossless inside. Plus 1300+ more verified stations and 550 "single‑artist" stations that play one musician around the clock.
+### 📻 Internet radio from your own sources
+Add a station by its stream URL or connect your own playlist. The player does not bundle a station catalogue. See the [Radio guide](https://shikardos.net/en/manual/radio.html).
 
 ### 📡 Radar: stations ranked by *your* network
 The same station plays differently for different people — it depends on your carrier, Wi‑Fi and where the server stands. **RADAR** turns your phone into a measuring instrument: it knocks on every station from your own network, times the first sound, and (with **Deep check**) listens for dropouts. The list then re‑orders itself so the stations that start fastest and play steadiest *for you* are on top.
@@ -84,7 +84,6 @@ The protocol, the relay and the client-side crypto are open: **https://github.co
 
 <p align="center">
   <img src="screenshots/player.jpg" width="260" alt="Now playing: Audiophile Analog Collection Vol. 1, DSD256">
-  <img src="screenshots/radio-hires.jpg" width="260" alt="Hi-Res tab: FLAC radio stations">
 </p>
 <p align="center">
   <img src="screenshots/equalizer.jpg" width="640" alt="15-band equalizer with CRYSTAL and GRAVITY">
