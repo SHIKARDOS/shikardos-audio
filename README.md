@@ -11,14 +11,13 @@
   <a href="https://shikardos.net">shikardos.net</a>
 </p>
 
-**Current release: SHIKARDOS AUDIO 1.2.9+1005 (8 December 2026).**
+**Current release: SHIKARDOS AUDIO 1.3.0+1015 (27 December 2026).**
 
-This update installs **over the already installed app** and keeps the library, playlists, settings and chats. The internal build number was raised so Android accepts updating from 1.2.8 and earlier 1.2.9 without reinstalling. Also fixed in this build: the Android widget playback button, Windows “Save as…”, localizations, and the SHALASH image cache.
+This stable release installs **over the already installed app** and keeps the library, playlists, settings and chats. It fixes the visual offset of the main-screen horizontal volume slider so it is centered exactly under the Play button. The volume control algorithm and the audio path are unchanged. The internal build number is raised so Android accepts the update over earlier builds.
 
 | Build | APK | Size | SHA-256 |
 |---|---|---|---|
-| ARM64 (Android 8.0+) | [`SHIKARDOS-AUDIO-1.2.9+1005-arm64.apk`](https://shikardos.net/downloads/SHIKARDOS-AUDIO-1.2.9+1005-arm64.apk) | 82 751 602 bytes | `209DD355F200E65B3B0AC0AD3D1A12032113F42076C8E5CABE077560849C46F6` |
-| ARMv7 (32‑bit) | [`SHIKARDOS-AUDIO-1.2.9+1005-arm.apk`](https://shikardos.net/downloads/SHIKARDOS-AUDIO-1.2.9+1005-arm.apk) | 73 003 644 bytes | `9757EE8EF8B1FD9F388B1CFCB957E6C77F0029E67544F0020C29D582FAAE5446` |
+| Universal — ARM64 + ARMv7 (Android 8.0+) | [`SHIKARDOS-AUDIO-1.3.0+1015-universal.apk`](https://shikardos.net/downloads/SHIKARDOS-AUDIO-1.3.0+1015-universal.apk) | 129 087 432 bytes | `D80A07670CDE98257F5DDFBCFA207C3BCC7E5A1FF7F4B61E727C17D21C5451AC` |
 
 No ads. No accounts. No subscriptions. No tracking — your music and your habits stay on your phone.
 Android 8.0 and newer · 18 interface languages, English included.
